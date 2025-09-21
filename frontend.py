@@ -37,3 +37,4 @@ for speaker, message in reversed(st.session_state.chat_history):
             f"<div style='background-color:#F1F0F0;padding:10px;border-radius:8px;margin-bottom:5px;color:black'><b>Bot:</b> {message}</div>",
             unsafe_allow_html=True
         )
+        # ..

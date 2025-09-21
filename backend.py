@@ -23,7 +23,7 @@ from langgraph.checkpoint.memory import MemorySaver
 
 class ChatState(TypedDict):
     messages: Annotated[list[BaseMessage], add_messages]
-
+#  --
 def chat_node(state: ChatState):
     # assume state['messages'] already has history if any
     messages = state.get('messages', [])
